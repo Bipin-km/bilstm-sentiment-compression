@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset tensors are not distributed (see data/README.md)
+data/*
+!data/README.md
+
+# Phase-completion markers written by the pipeline
+results/**/DONE

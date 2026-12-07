@@ -1,0 +1,50 @@
+{
+  "fp32": {
+    "latency_ms": {
+      "mean_ms": 7.399320496430543,
+      "p50_ms": 7.134792504075449,
+      "p95_ms": 8.860851490317145,
+      "n_runs": 300
+    },
+    "size_bytes": 1727460
+  },
+  "dynamic": {
+    "latency_ms": {
+      "mean_ms": 3.9009197830940443,
+      "p50_ms": 3.80012700043153,
+      "p95_ms": 4.42680429914617,
+      "n_runs": 300
+    },
+    "size_bytes": 1214040
+  },
+  "static_ptq": {
+    "latency_ms": {
+      "mean_ms": 86.14319440685601,
+      "p50_ms": 85.68268599628936,
+      "p95_ms": 90.62366999205551,
+      "n_runs": 300
+    },
+    "size_bytes": 1276273
+  },
+  "qat": {
+    "latency_ms": {
+      "mean_ms": 88.52603376629607,
+      "p50_ms": 86.7568260000553,
+      "p95_ms": 97.34258264943493,
+      "n_runs": 300
+    },
+    "size_bytes": 1276273
+  },
+  "param_counts": {
+    "fp32": {
+      "param_numel": 430209,
+      "buffer_numel": 0,
+      "total_numel": 430209
+    },
+    "dynamic": {
+      "param_numel": 256000,
+      "buffer_numel": 0,
+      "total_numel": 256000
+    }
+  }
+}

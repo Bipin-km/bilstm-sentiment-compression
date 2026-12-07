@@ -1,0 +1,22 @@
+{
+  "attempted_op_types": [
+    "LSTM",
+    "MatMul",
+    "Gemm",
+    "Gather"
+  ],
+  "export_succeeded": true,
+  "size_bytes": 472461,
+  "accuracy": 0.9378833333333333,
+  "precision": 0.9500805152979066,
+  "recall": 0.9243333333333333,
+  "f1": 0.9370300910672952,
+  "roc_auc": 0.9839558673111112,
+  "n": 300000,
+  "latency_ms": {
+    "mean_ms": 0.9203262867110121,
+    "p50_ms": 0.7792314991093008,
+    "p95_ms": 1.406268149185053,
+    "n_runs": 300
+  }
+}

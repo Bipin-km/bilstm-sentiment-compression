@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Where the Weights Actually Are: Pruning, Embedding Compression, Distillation, and Quantization for BiLSTM Sentiment Classification"
+authors:
+  - family-names: Marasini
+    given-names: Bipin Kumar
+  - family-names: Chaudhary
+    given-names: Dharmendra Singh
+  - family-names: Dallakoti
+    given-names: Kohinoor
+  - family-names: Kathayat
+    given-names: Ramesh
+  - family-names: Sapkota
+    given-names: Binod
+license: MIT
+type: software
+preferred-citation:
+  type: article
+  title: "Where the Weights Actually Are: Pruning, Embedding Compression, Distillation, and Quantization for BiLSTM Sentiment Classification"
+  authors:
+    - family-names: Marasini
+      given-names: Bipin Kumar
+    - family-names: Chaudhary
+      given-names: Dharmendra Singh
+    - family-names: Dallakoti
+      given-names: Kohinoor
+    - family-names: Kathayat
+      given-names: Ramesh
+    - family-names: Sapkota
+      given-names: Binod
+  year: 2026
+  url: "https://doi.org/10.0000/placeholder"

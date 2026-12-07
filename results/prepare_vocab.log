@@ -1,0 +1,185 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1785773792.948512  408431 sentencepiece_trainer.cc:105] Starts training with : 
+trainer_spec {
+  input: data/corpus.txt
+  input_format: 
+  model_prefix: data/vocab8000/spm
+  model_type: UNIGRAM
+  vocab_size: 8000
+  self_test_sample_size: 0
+  character_coverage: 0.9995
+  input_sentence_size: 0
+  shuffle_input_sentence: 1
+  seed_sentencepiece_size: 1000000
+  shrinking_factor: 0.75
+  max_sentence_length: 4192
+  num_threads: 16
+  num_sub_iterations: 2
+  max_sentencepiece_length: 16
+  split_by_unicode_script: 1
+  split_by_number: 1
+  split_by_whitespace: 1
+  split_digits: 0
+  pretokenization_delimiter: 
+  treat_whitespace_as_suffix: 0
+  allow_whitespace_only_pieces: 0
+  required_chars: 
+  byte_fallback: 0
+  vocabulary_output_piece_score: 1
+  train_extremely_large_corpus: 0
+  seed_sentencepieces_file: 
+  hard_vocab_limit: 1
+  use_all_vocab: 0
+  unk_id: 1
+  bos_id: 2
+  eos_id: 3
+  pad_id: 0
+  unk_piece: <unk>
+  bos_piece: <s>
+  eos_piece: </s>
+  pad_piece: <pad>
+  unk_surface:  ⁇ 
+  enable_differential_privacy: 0
+  differential_privacy_noise_level: 0
+  differential_privacy_clipping_threshold: 0
+}
+normalizer_spec {
+  name: nmt_nfkc
+  add_dummy_prefix: 1
+  remove_extra_whitespaces: 1
+  escape_whitespaces: 1
+  normalization_rule_tsv: 
+}
+denormalizer_spec {}
+I0000 00:00:1785773792.948738  408431 trainer_interface.cc:364] SentenceIterator is not specified. Using MultiFileSentenceIterator.
+I0000 00:00:1785773792.949109  408431 trainer_interface.cc:193] Loading corpus: data/corpus.txt
+W0000 00:00:1785773792.950154  408431 trainer_interface.cc:393] Found too long line (4221 > 4192).
+W0000 00:00:1785773792.950383  408431 trainer_interface.cc:395] Too long lines are skipped in the training.
+W0000 00:00:1785773792.950429  408431 trainer_interface.cc:396] The maximum length can be changed with --max_sentence_length=<size> flag.
+I0000 00:00:1785773793.305486  408431 trainer_interface.cc:155] Loaded 1000000 lines
+W0000 00:00:1785773793.653496  408431 trainer_interface.cc:130] Too many sentences are loaded! (1997254), which may slow down training.
+W0000 00:00:1785773793.653608  408431 trainer_interface.cc:132] Consider using --input_sentence_size=<size> and --shuffle_input_sentence=true.
+W0000 00:00:1785773793.653673  408431 trainer_interface.cc:135] They allow to randomly sample <size> sentences from the entire corpus.
+I0000 00:00:1785773793.653715  408431 trainer_interface.cc:422] Loaded all 1997254 sentences
+I0000 00:00:1785773793.653749  408431 trainer_interface.cc:429] Skipped 2746 too long sentences.
+I0000 00:00:1785773793.653863  408431 trainer_interface.cc:440] Adding meta_piece: <pad>
+I0000 00:00:1785773793.653901  408431 trainer_interface.cc:440] Adding meta_piece: <unk>
+I0000 00:00:1785773793.653937  408431 trainer_interface.cc:440] Adding meta_piece: <s>
+I0000 00:00:1785773793.653973  408431 trainer_interface.cc:440] Adding meta_piece: </s>
+I0000 00:00:1785773793.654027  408431 trainer_interface.cc:445] Normalizing sentences...
+I0000 00:00:1785773799.866140  408431 trainer_interface.cc:555] all chars count=447701770
+I0000 00:00:1785773799.866458  408431 trainer_interface.cc:566] Done: 99.9516% characters are covered.
+I0000 00:00:1785773799.866523  408431 trainer_interface.cc:578] Alphabet size=82
+I0000 00:00:1785773799.866588  408431 trainer_interface.cc:579] Final character coverage=0.999516
+I0000 00:00:1785773807.552645  408431 trainer_interface.cc:609] Done! preprocessed 1997254 sentences.
+I0000 00:00:1785773832.518349  408431 unigram_model_trainer.cc:297] Making suffix array...
+I0000 00:00:1785773950.016934  408431 unigram_model_trainer.cc:301] Extracting frequent sub strings... node_num=229319268
+I0000 00:00:1785774146.820219  408431 unigram_model_trainer.cc:354] Initialized 898347 seed sentencepieces
+I0000 00:00:1785774149.019271  408431 trainer_interface.cc:615] Tokenizing input sentences with whitespace: 1997254
+I0000 00:00:1785774159.969502  408431 trainer_interface.cc:626] Done! 1304068
+I0000 00:00:1785774160.038477  408431 unigram_model_trainer.cc:628] Using 1304068 sentences for EM training
+I0000 00:00:1785774161.750443  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=328109 obj=10.6592 num_tokens=98969430 num_tokens/piece=301.636
+I0000 00:00:1785774163.022731  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=293833 obj=8.30286 num_tokens=99045806 num_tokens/piece=337.082
+I0000 00:00:1785774166.151106  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=220361 obj=8.25705 num_tokens=99116126 num_tokens/piece=449.79
+I0000 00:00:1785774167.155623  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=220266 obj=8.2543 num_tokens=99141362 num_tokens/piece=450.098
+I0000 00:00:1785774169.885945  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=165197 obj=8.26533 num_tokens=99290229 num_tokens/piece=601.041
+I0000 00:00:1785774170.797060  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=165197 obj=8.26271 num_tokens=99298806 num_tokens/piece=601.093
+I0000 00:00:1785774173.173023  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=123897 obj=8.27958 num_tokens=99500435 num_tokens/piece=803.09
+I0000 00:00:1785774174.025111  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=123897 obj=8.27764 num_tokens=99507567 num_tokens/piece=803.148
+I0000 00:00:1785774176.001033  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=92922 obj=8.29859 num_tokens=99759948 num_tokens/piece=1073.59
+I0000 00:00:1785774176.885211  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=92922 obj=8.29533 num_tokens=99760040 num_tokens/piece=1073.59
+I0000 00:00:1785774178.667771  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=69691 obj=8.32281 num_tokens=100112310 num_tokens/piece=1436.52
+I0000 00:00:1785774179.428647  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=69691 obj=8.31812 num_tokens=100112360 num_tokens/piece=1436.52
+I0000 00:00:1785774180.886641  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=52268 obj=8.35618 num_tokens=100593630 num_tokens/piece=1924.57
+I0000 00:00:1785774181.531475  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=52268 obj=8.35185 num_tokens=100593510 num_tokens/piece=1924.57
+I0000 00:00:1785774182.908869  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=39201 obj=8.4 num_tokens=101227708 num_tokens/piece=2582.27
+I0000 00:00:1785774183.529598  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=39201 obj=8.39126 num_tokens=101229661 num_tokens/piece=2582.32
+I0000 00:00:1785774184.766590  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=29400 obj=8.45658 num_tokens=102076878 num_tokens/piece=3472
+I0000 00:00:1785774185.340267  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=29400 obj=8.44517 num_tokens=102077168 num_tokens/piece=3472.01
+I0000 00:00:1785774186.489418  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=22050 obj=8.52931 num_tokens=103177743 num_tokens/piece=4679.26
+I0000 00:00:1785774187.031854  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=22050 obj=8.51467 num_tokens=103176608 num_tokens/piece=4679.21
+I0000 00:00:1785774188.171275  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=16537 obj=8.6188 num_tokens=104592824 num_tokens/piece=6324.78
+I0000 00:00:1785774188.710564  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=16537 obj=8.60011 num_tokens=104603178 num_tokens/piece=6325.4
+I0000 00:00:1785774189.844126  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=12402 obj=8.72685 num_tokens=106399999 num_tokens/piece=8579.26
+I0000 00:00:1785774190.437238  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=12402 obj=8.70338 num_tokens=106460846 num_tokens/piece=8584.17
+I0000 00:00:1785774191.478015  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=9301 obj=8.85907 num_tokens=108705605 num_tokens/piece=11687.5
+I0000 00:00:1785774191.983741  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=9301 obj=8.82929 num_tokens=108701170 num_tokens/piece=11687
+I0000 00:00:1785774193.014550  408431 unigram_model_trainer.cc:644] EM sub_iter=0 size=8800 obj=8.85915 num_tokens=109160661 num_tokens/piece=12404.6
+I0000 00:00:1785774193.581711  408431 unigram_model_trainer.cc:644] EM sub_iter=1 size=8800 obj=8.85359 num_tokens=109161212 num_tokens/piece=12404.7
+I0000 00:00:1785774193.586006  408431 trainer_interface.cc:702] Saving model: data/vocab8000/spm.model
+I0000 00:00:1785774193.608972  408431 trainer_interface.cc:714] Saving vocabs: data/vocab8000/spm.vocab
+I0000 00:00:1785774307.666811  408431 sentencepiece_trainer.cc:105] Starts training with : 
+trainer_spec {
+  input: data/corpus.txt
+  input_format: 
+  model_prefix: data/vocab4000/spm
+  model_type: UNIGRAM
+  vocab_size: 4000
+  self_test_sample_size: 0
+  character_coverage: 0.9995
+  input_sentence_size: 0
+  shuffle_input_sentence: 1
+  seed_sentencepiece_size: 1000000
+  shrinking_factor: 0.75
+  max_sentence_length: 4192
+  num_threads: 16
+  num_sub_iterations: 2
+  max_sentencepiece_length: 16
+  split_by_unicode_script: 1
+  split_by_number: 1
+  split_by_whitespace: 1
+  split_digits: 0
+  pretokenization_delimiter: 
+  treat_whitespace_as_suffix: 0
+  allow_whitespace_only_pieces: 0
+  required_chars: 
+  byte_fallback: 0
+  vocabulary_output_piece_score: 1
+  train_extremely_large_corpus: 0
+  seed_sentencepieces_file: 
+  hard_vocab_limit: 1
+  use_all_vocab: 0
+  unk_id: 1
+  bos_id: 2
+  eos_id: 3
+  pad_id: 0
+  unk_piece: <unk>
+  bos_piece: <s>
+  eos_piece: </s>
+  pad_piece: <pad>
+  unk_surface:  ⁇ 
+  enable_differential_privacy: 0
+  differential_privacy_noise_level: 0
+  differential_privacy_clipping_threshold: 0
+}
+normalizer_spec {
+  name: nmt_nfkc
+  add_dummy_prefix: 1
+  remove_extra_whitespaces: 1
+  escape_whitespaces: 1
+  normalization_rule_tsv: 
+}
+denormalizer_spec {}
+I0000 00:00:1785774307.668123  408431 trainer_interface.cc:364] SentenceIterator is not specified. Using MultiFileSentenceIterator.
+I0000 00:00:1785774307.668486  408431 trainer_interface.cc:193] Loading corpus: data/corpus.txt
+W0000 00:00:1785774307.672586  408431 trainer_interface.cc:393] Found too long line (4221 > 4192).
+W0000 00:00:1785774307.672775  408431 trainer_interface.cc:395] Too long lines are skipped in the training.
+W0000 00:00:1785774307.672816  408431 trainer_interface.cc:396] The maximum length can be changed with --max_sentence_length=<size> flag.
+I0000 00:00:1785774308.791680  408431 trainer_interface.cc:155] Loaded 1000000 lines
+W0000 00:00:1785774309.810481  408431 trainer_interface.cc:130] Too many sentences are loaded! (1997254), which may slow down training.
+W0000 00:00:1785774309.810620  408431 trainer_interface.cc:132] Consider using --input_sentence_size=<size> and --shuffle_input_sentence=true.
+W0000 00:00:1785774309.810690  408431 trainer_interface.cc:135] They allow to randomly sample <size> sentences from the entire corpus.
+I0000 00:00:1785774309.810715  408431 trainer_interface.cc:422] Loaded all 1997254 sentences
+I0000 00:00:1785774309.810736  408431 trainer_interface.cc:429] Skipped 2746 too long sentences.
+I0000 00:00:1785774309.810838  408431 trainer_interface.cc:440] Adding meta_piece: <pad>
+I0000 00:00:1785774309.810863  408431 trainer_interface.cc:440] Adding meta_piece: <unk>
+I0000 00:00:1785774309.810898  408431 trainer_interface.cc:440] Adding meta_piece: <s>
+I0000 00:00:1785774309.810925  408431 trainer_interface.cc:440] Adding meta_piece: </s>
+I0000 00:00:1785774309.811117  408431 trainer_interface.cc:445] Normalizing sentences...
+I0000 00:00:1785774317.095802  408431 trainer_interface.cc:555] all chars count=447701770
+I0000 00:00:1785774317.096367  408431 trainer_interface.cc:566] Done: 99.9516% characters are covered.
+I0000 00:00:1785774317.096557  408431 trainer_interface.cc:578] Alphabet size=82
+I0000 00:00:1785774317.096724  408431 trainer_interface.cc:579] Final character coverage=0.999516
+I0000 00:00:1785774325.100600  408431 trainer_interface.cc:609] Done! preprocessed 1997254 sentences.
+I0000 00:00:1785774359.088899  408431 unigram_model_trainer.cc:297] Making suffix array...
+I0000 00:00:1785774530.116975  408431 unigram_model_trainer.cc:301] Extracting frequent sub strings... node_num=229319268

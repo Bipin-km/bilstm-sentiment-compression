@@ -1,0 +1,81 @@
+{
+  "fitnets_3seed": {
+    "per_seed": {
+      "42": {
+        "accuracy": 0.9374233333333334,
+        "precision": 0.9433734044206585,
+        "recall": 0.9307133333333333,
+        "f1": 0.937000607409048,
+        "roc_auc": 0.9835176840666667,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 2189.3
+      },
+      "13": {
+        "accuracy": 0.9368633333333334,
+        "precision": 0.9500188854170244,
+        "recall": 0.9222466666666667,
+        "f1": 0.9359267966781117,
+        "roc_auc": 0.9834467153111112,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 3734.1
+      },
+      "1337": {
+        "accuracy": 0.9367733333333333,
+        "precision": 0.9354090516382003,
+        "recall": 0.93834,
+        "f1": 0.9368722335008487,
+        "roc_auc": 0.9833610808444444,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 3647.4
+      }
+    },
+    "accuracy_mean": 0.9370200000000001,
+    "accuracy_std": 0.0002875567576825415
+  },
+  "no_kd_control_3seed": {
+    "per_seed": {
+      "42": {
+        "stage": "no_kd_control",
+        "accuracy": 0.9351233333333333,
+        "precision": 0.9405717371494144,
+        "recall": 0.92894,
+        "f1": 0.9347196833755388,
+        "roc_auc": 0.9825554028666666,
+        "n": 300000,
+        "loss": 0.16753871809005738,
+        "stopped_epoch": 19,
+        "checkpoint": "checkpoints/phase6_no_kd_control.pt",
+        "raw_file_bytes": 3074347,
+        "dense_equivalent_bytes": 1720836,
+        "total_params": 430209,
+        "nonzero_params": 263212,
+        "sparsity": 0.38817644447233784
+      },
+      "13": {
+        "accuracy": 0.9357,
+        "precision": 0.946298092025294,
+        "recall": 0.9238266666666667,
+        "f1": 0.9349273709848265,
+        "roc_auc": 0.9828864463555558,
+        "n": 300000,
+        "loss": 0.16798905873934428,
+        "stopped_epoch": 20
+      },
+      "1337": {
+        "accuracy": 0.9352666666666667,
+        "precision": 0.9457750710072099,
+        "recall": 0.92348,
+        "f1": 0.9344945760699445,
+        "roc_auc": 0.9827651999555556,
+        "n": 300000,
+        "loss": 0.16662973348299662,
+        "stopped_epoch": 20
+      }
+    },
+    "accuracy_mean": 0.9353633333333334,
+    "accuracy_std": 0.000245145459464975
+  }
+}

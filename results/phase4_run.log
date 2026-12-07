@@ -1,0 +1,101 @@
+device: cuda
+Student config: vocab kwargs={'vocab_size': 4000}, pruning knee=97%
+
+=== KD variant: vanilla (seed 42) ===
+[vanilla seed42] epoch  1/20 train_loss=4.9700 val_loss=4.5865 *
+[vanilla seed42] epoch  2/20 train_loss=4.6122 val_loss=4.5221 *
+[vanilla seed42] epoch  3/20 train_loss=4.5576 val_loss=4.4854 *
+[vanilla seed42] epoch  4/20 train_loss=4.5233 val_loss=4.4640 *
+[vanilla seed42] epoch  5/20 train_loss=4.5014 val_loss=4.4565 *
+[vanilla seed42] epoch  6/20 train_loss=4.4861 val_loss=4.4369 *
+[vanilla seed42] epoch  7/20 train_loss=4.4743 val_loss=4.4281 *
+[vanilla seed42] epoch  8/20 train_loss=4.4654 val_loss=4.4199 *
+[vanilla seed42] epoch  9/20 train_loss=4.4582 val_loss=4.4148 *
+[vanilla seed42] epoch 10/20 train_loss=4.4521 val_loss=4.4098 *
+[vanilla seed42] epoch 11/20 train_loss=4.4469 val_loss=4.4074 *
+[vanilla seed42] epoch 12/20 train_loss=4.4426 val_loss=4.4033 *
+[vanilla seed42] epoch 13/20 train_loss=4.4386 val_loss=4.4025 *
+[vanilla seed42] epoch 14/20 train_loss=4.4354 val_loss=4.3991 *
+[vanilla seed42] epoch 15/20 train_loss=4.4325 val_loss=4.3966 *
+[vanilla seed42] epoch 16/20 train_loss=4.4296 val_loss=4.3950 *
+[vanilla seed42] epoch 17/20 train_loss=4.4273 val_loss=4.3995 
+[vanilla seed42] epoch 18/20 train_loss=4.4247 val_loss=4.3920 *
+[vanilla seed42] epoch 19/20 train_loss=4.4232 val_loss=4.3916 *
+[vanilla seed42] epoch 20/20 train_loss=4.4212 val_loss=4.3900 *
+vanilla: test_acc=0.9396 f1=0.9392
+
+=== KD variant: fitnets (seed 42) ===
+[fitnets seed42] epoch  1/20 train_loss=0.4371 val_loss=0.2894 *
+[fitnets seed42] epoch  2/20 train_loss=0.2831 val_loss=0.2572 *
+[fitnets seed42] epoch  3/20 train_loss=0.2579 val_loss=0.2413 *
+[fitnets seed42] epoch  4/20 train_loss=0.2409 val_loss=0.2266 *
+[fitnets seed42] epoch  5/20 train_loss=0.2285 val_loss=0.2223 *
+[fitnets seed42] epoch  6/20 train_loss=0.2189 val_loss=0.2125 *
+[fitnets seed42] epoch  7/20 train_loss=0.2109 val_loss=0.2062 *
+[fitnets seed42] epoch  8/20 train_loss=0.2042 val_loss=0.1996 *
+[fitnets seed42] epoch  9/20 train_loss=0.1988 val_loss=0.1966 *
+[fitnets seed42] epoch 10/20 train_loss=0.1941 val_loss=0.1928 *
+[fitnets seed42] epoch 11/20 train_loss=0.1900 val_loss=0.1915 *
+[fitnets seed42] epoch 12/20 train_loss=0.1861 val_loss=0.1887 *
+[fitnets seed42] epoch 13/20 train_loss=0.1822 val_loss=0.1901 
+[fitnets seed42] epoch 14/20 train_loss=0.1794 val_loss=0.1856 *
+[fitnets seed42] epoch 15/20 train_loss=0.1765 val_loss=0.1853 *
+[fitnets seed42] epoch 16/20 train_loss=0.1737 val_loss=0.1829 *
+[fitnets seed42] epoch 17/20 train_loss=0.1711 val_loss=0.1823 *
+[fitnets seed42] epoch 18/20 train_loss=0.1685 val_loss=0.1827 
+[fitnets seed42] epoch 19/20 train_loss=0.1661 val_loss=0.1832 
+[fitnets seed42] epoch 20/20 train_loss=0.1643 val_loss=0.1808 *
+fitnets: test_acc=0.9374 f1=0.9370
+
+=== KD variant: afd (seed 42) ===
+[afd seed42] epoch  1/20 train_loss=0.3365 val_loss=0.2347 *
+[afd seed42] epoch  2/20 train_loss=0.2536 val_loss=0.2882 
+[afd seed42] epoch  3/20 train_loss=0.3756 val_loss=0.4964 
+[afd seed42] epoch  4/20 train_loss=0.7153 val_loss=0.9796 
+[afd seed42] early stop (patience=3)
+afd: test_acc=0.8872 f1=0.8829
+
+Winner KD variant: vanilla
+[vanilla seed13] epoch  1/20 train_loss=4.9800 val_loss=4.5932 *
+[vanilla seed13] epoch  2/20 train_loss=4.6175 val_loss=4.5353 *
+[vanilla seed13] epoch  3/20 train_loss=4.5699 val_loss=4.5011 *
+[vanilla seed13] epoch  4/20 train_loss=4.5384 val_loss=4.4756 *
+[vanilla seed13] epoch  5/20 train_loss=4.5170 val_loss=4.4629 *
+[vanilla seed13] epoch  6/20 train_loss=4.5013 val_loss=4.4480 *
+[vanilla seed13] epoch  7/20 train_loss=4.4893 val_loss=4.4396 *
+[vanilla seed13] epoch  8/20 train_loss=4.4792 val_loss=4.4304 *
+[vanilla seed13] epoch  9/20 train_loss=4.4707 val_loss=4.4245 *
+[vanilla seed13] epoch 10/20 train_loss=4.4641 val_loss=4.4212 *
+[vanilla seed13] epoch 11/20 train_loss=4.4581 val_loss=4.4135 *
+[vanilla seed13] epoch 12/20 train_loss=4.4532 val_loss=4.4206 
+[vanilla seed13] epoch 13/20 train_loss=4.4487 val_loss=4.4069 *
+[vanilla seed13] epoch 14/20 train_loss=4.4451 val_loss=4.4042 *
+[vanilla seed13] epoch 15/20 train_loss=4.4416 val_loss=4.4038 *
+[vanilla seed13] epoch 16/20 train_loss=4.4386 val_loss=4.4064 
+[vanilla seed13] epoch 17/20 train_loss=4.4358 val_loss=4.3980 *
+[vanilla seed13] epoch 18/20 train_loss=4.4334 val_loss=4.3967 *
+[vanilla seed13] epoch 19/20 train_loss=4.4312 val_loss=4.3978 
+[vanilla seed13] epoch 20/20 train_loss=4.4291 val_loss=4.3955 *
+[vanilla seed1337] epoch  1/20 train_loss=5.0065 val_loss=4.5996 *
+[vanilla seed1337] epoch  2/20 train_loss=4.6283 val_loss=4.5356 *
+[vanilla seed1337] epoch  3/20 train_loss=4.5813 val_loss=4.5032 *
+[vanilla seed1337] epoch  4/20 train_loss=4.5505 val_loss=4.4805 *
+[vanilla seed1337] epoch  5/20 train_loss=4.5287 val_loss=4.4660 *
+[vanilla seed1337] epoch  6/20 train_loss=4.5125 val_loss=4.4502 *
+[vanilla seed1337] epoch  7/20 train_loss=4.4996 val_loss=4.4408 *
+[vanilla seed1337] epoch  8/20 train_loss=4.4892 val_loss=4.4327 *
+[vanilla seed1337] epoch  9/20 train_loss=4.4811 val_loss=4.4294 *
+[vanilla seed1337] epoch 10/20 train_loss=4.4744 val_loss=4.4225 *
+[vanilla seed1337] epoch 11/20 train_loss=4.4683 val_loss=4.4175 *
+[vanilla seed1337] epoch 12/20 train_loss=4.4611 val_loss=4.4173 *
+[vanilla seed1337] epoch 13/20 train_loss=4.4564 val_loss=4.4152 *
+[vanilla seed1337] epoch 14/20 train_loss=4.4524 val_loss=4.4077 *
+[vanilla seed1337] epoch 15/20 train_loss=4.4491 val_loss=4.4065 *
+[vanilla seed1337] epoch 16/20 train_loss=4.4464 val_loss=4.4030 *
+[vanilla seed1337] epoch 17/20 train_loss=4.4433 val_loss=4.4038 
+[vanilla seed1337] epoch 18/20 train_loss=4.4408 val_loss=4.4040 
+[vanilla seed1337] epoch 19/20 train_loss=4.4386 val_loss=4.3982 *
+[vanilla seed1337] epoch 20/20 train_loss=4.4364 val_loss=4.3984 
+
+summary written.
+Phase 4 DONE marker written to results/phase4

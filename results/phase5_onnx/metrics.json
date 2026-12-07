@@ -1,0 +1,34 @@
+{
+  "fp32": {
+    "accuracy": 0.93804,
+    "precision": 0.9508068499917668,
+    "recall": 0.92388,
+    "f1": 0.9371500446319889,
+    "roc_auc": 0.9839958163333332,
+    "n": 300000,
+    "size_bytes": 1745079,
+    "latency_ms": {
+      "mean_ms": 1.4964830933301225,
+      "p50_ms": 1.459075499951723,
+      "p95_ms": 2.311778400417097,
+      "n_runs": 300
+    }
+  },
+  "int8": {
+    "accuracy": 0.9379566666666667,
+    "precision": 0.9509469449955038,
+    "recall": 0.9235533333333333,
+    "f1": 0.9370499764947798,
+    "roc_auc": 0.9839497245777779,
+    "n": 300000,
+    "size_bytes": 1240177,
+    "latency_ms": {
+      "mean_ms": 1.0793274399657093,
+      "p50_ms": 1.0118125001099543,
+      "p95_ms": 1.7229934508577571,
+      "n_runs": 300
+    }
+  },
+  "export_method": "legacy TorchScript exporter (dynamo=False); PackedSequence replaced with an explicit reverse-index/gather equivalent (NoPackExportWrapper) verified to ~1e-6 max logit diff vs. the packed forward",
+  "quantization_scope": "LSTM/MatMul/Gemm only (embedding excluded, matching Phase 5)"
+}

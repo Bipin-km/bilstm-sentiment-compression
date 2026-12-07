@@ -1,0 +1,35 @@
+device: cuda
+[no_kd_control] epoch  1/20 train_loss=0.3941 val_loss=0.2613 *
+[no_kd_control] epoch  2/20 train_loss=0.2588 val_loss=0.2355 *
+[no_kd_control] epoch  3/20 train_loss=0.2385 val_loss=0.2209 *
+[no_kd_control] epoch  4/20 train_loss=0.2240 val_loss=0.2096 *
+[no_kd_control] epoch  5/20 train_loss=0.2127 val_loss=0.2096 *
+[no_kd_control] epoch  6/20 train_loss=0.2038 val_loss=0.1977 *
+[no_kd_control] epoch  7/20 train_loss=0.1968 val_loss=0.1924 *
+[no_kd_control] epoch  8/20 train_loss=0.1906 val_loss=0.1857 *
+[no_kd_control] epoch  9/20 train_loss=0.1855 val_loss=0.1824 *
+[no_kd_control] epoch 10/20 train_loss=0.1810 val_loss=0.1800 *
+[no_kd_control] epoch 11/20 train_loss=0.1765 val_loss=0.1772 *
+[no_kd_control] epoch 12/20 train_loss=0.1730 val_loss=0.1747 *
+[no_kd_control] epoch 13/20 train_loss=0.1693 val_loss=0.1756 
+[no_kd_control] epoch 14/20 train_loss=0.1665 val_loss=0.1722 *
+[no_kd_control] epoch 15/20 train_loss=0.1634 val_loss=0.1725 
+[no_kd_control] epoch 16/20 train_loss=0.1605 val_loss=0.1690 *
+[no_kd_control] epoch 17/20 train_loss=0.1578 val_loss=0.1704 
+[no_kd_control] epoch 18/20 train_loss=0.1553 val_loss=0.1748 
+[no_kd_control] epoch 19/20 train_loss=0.1533 val_loss=0.1707 
+[no_kd_control] early stop (patience=3)
+no_kd_control: {'accuracy': 0.9351233333333333, 'precision': 0.9405717371494144, 'recall': 0.92894, 'f1': 0.9347196833755388, 'roc_auc': 0.9825554028666666, 'n': 300000, 'loss': 0.16753871809005738, 'stopped_epoch': 19}
+[equal_size_control] epoch  1/20 train_loss=0.2686 val_loss=0.1978 *
+[equal_size_control] epoch  2/20 train_loss=0.1887 val_loss=0.1775 *
+[equal_size_control] epoch  3/20 train_loss=0.1696 val_loss=0.1690 *
+[equal_size_control] epoch  4/20 train_loss=0.1582 val_loss=0.1691 
+[equal_size_control] epoch  5/20 train_loss=0.1490 val_loss=0.1601 *
+[equal_size_control] epoch  6/20 train_loss=0.1415 val_loss=0.1555 *
+[equal_size_control] epoch  7/20 train_loss=0.1347 val_loss=0.1587 
+[equal_size_control] epoch  8/20 train_loss=0.1284 val_loss=0.1561 
+[equal_size_control] epoch  9/20 train_loss=0.1228 val_loss=0.1558 
+[equal_size_control] early stop (patience=3)
+equal_size_control: {'accuracy': 0.9412533333333334, 'precision': 0.9435776803785167, 'recall': 0.9386333333333333, 'f1': 0.9410990127467298, 'roc_auc': 0.985092935, 'n': 300000, 'loss': 0.15395584320386252, 'stopped_epoch': 9}
+
+Controls done and cached — the real Phase 6 run will reuse these.

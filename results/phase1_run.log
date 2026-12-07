@@ -1,0 +1,44 @@
+device: cuda
+rows -> train: 1400000 val: 300000 test: 300000
+[seed 42] loaded exact checkpoints/init_seed42.pt (the LTH rewind point)
+[seed 42] epoch  1/20 train_loss=0.2649 val_loss=0.1910 *
+[seed 42] epoch  2/20 train_loss=0.1794 val_loss=0.1700 *
+[seed 42] epoch  3/20 train_loss=0.1585 val_loss=0.1624 *
+[seed 42] epoch  4/20 train_loss=0.1455 val_loss=0.1558 *
+[seed 42] epoch  5/20 train_loss=0.1355 val_loss=0.1514 *
+[seed 42] epoch  6/20 train_loss=0.1270 val_loss=0.1550 
+[seed 42] epoch  7/20 train_loss=0.1192 val_loss=0.1532 
+[seed 42] epoch  8/20 train_loss=0.1114 val_loss=0.1561 
+[seed 42] early stop (patience=3)
+[seed 42] test: {'accuracy': 0.94311, 'precision': 0.9451189702858903, 'recall': 0.9408533333333333, 'f1': 0.9429813278632113, 'roc_auc': 0.9857594572666668, 'n': 300000, 'loss': 0.15048378733476003, 'stopped_epoch': 8, 'train_seconds': 502.9}
+[seed 42] saved checkpoints/phase1_seed42.pt
+[seed 13] fresh init from this seed (statistical run only)
+[seed 13] epoch  1/20 train_loss=0.2619 val_loss=0.1897 *
+[seed 13] epoch  2/20 train_loss=0.1768 val_loss=0.1725 *
+[seed 13] epoch  3/20 train_loss=0.1568 val_loss=0.1588 *
+[seed 13] epoch  4/20 train_loss=0.1443 val_loss=0.1557 *
+[seed 13] epoch  5/20 train_loss=0.1348 val_loss=0.1519 *
+[seed 13] epoch  6/20 train_loss=0.1262 val_loss=0.1515 *
+[seed 13] epoch  7/20 train_loss=0.1187 val_loss=0.1541 
+[seed 13] epoch  8/20 train_loss=0.1114 val_loss=0.1533 
+[seed 13] epoch  9/20 train_loss=0.1042 val_loss=0.1581 
+[seed 13] early stop (patience=3)
+[seed 13] test: {'accuracy': 0.9437433333333334, 'precision': 0.9422250274059064, 'recall': 0.94546, 'f1': 0.9438397417766168, 'roc_auc': 0.9859014355777778, 'n': 300000, 'loss': 0.1504968314743042, 'stopped_epoch': 9, 'train_seconds': 564.1}
+[seed 13] saved checkpoints/phase1_seed13.pt
+[seed 1337] fresh init from this seed (statistical run only)
+[seed 1337] epoch  1/20 train_loss=0.2646 val_loss=0.1999 *
+[seed 1337] epoch  2/20 train_loss=0.1792 val_loss=0.1707 *
+[seed 1337] epoch  3/20 train_loss=0.1579 val_loss=0.1616 *
+[seed 1337] epoch  4/20 train_loss=0.1451 val_loss=0.1651 
+[seed 1337] epoch  5/20 train_loss=0.1352 val_loss=0.1631 
+[seed 1337] epoch  6/20 train_loss=0.1265 val_loss=0.1535 *
+[seed 1337] epoch  7/20 train_loss=0.1186 val_loss=0.1541 
+[seed 1337] epoch  8/20 train_loss=0.1117 val_loss=0.1550 
+[seed 1337] epoch  9/20 train_loss=0.1041 val_loss=0.1578 
+[seed 1337] early stop (patience=3)
+[seed 1337] test: {'accuracy': 0.9431633333333334, 'precision': 0.9529439019903108, 'recall': 0.9323666666666667, 'f1': 0.9425429891394085, 'roc_auc': 0.9858316101777778, 'n': 300000, 'loss': 0.1509897623904546, 'stopped_epoch': 9, 'train_seconds': 566.7}
+[seed 1337] saved checkpoints/phase1_seed1337.pt
+
+summary: {'per_seed': {'42': {'accuracy': 0.94311, 'precision': 0.9451189702858903, 'recall': 0.9408533333333333, 'f1': 0.9429813278632113, 'roc_auc': 0.9857594572666668, 'n': 300000, 'loss': 0.15048378733476003, 'stopped_epoch': 8, 'train_seconds': 502.9}, '13': {'accuracy': 0.9437433333333334, 'precision': 0.9422250274059064, 'recall': 0.94546, 'f1': 0.9438397417766168, 'roc_auc': 0.9859014355777778, 'n': 300000, 'loss': 0.1504968314743042, 'stopped_epoch': 9, 'train_seconds': 564.1}, '1337': {'accuracy': 0.9431633333333334, 'precision': 0.9529439019903108, 'recall': 0.9323666666666667, 'f1': 0.9425429891394085, 'roc_auc': 0.9858316101777778, 'n': 300000, 'loss': 0.1509897623904546, 'stopped_epoch': 9, 'train_seconds': 566.7}}, 'accuracy_mean': 0.9433388888888888, 'accuracy_std': 0.0002868130547849434, 'f1_mean': 0.9431213529264122, 'f1_std': 0.0005385765895828103, 'roc_auc_mean': 0.9858308343407408, 'roc_auc_std': 5.79649989149252e-05, 'gate_accuracy': 0.85, 'gate_passed': True}
+
+Phase 1 DONE marker written to results/phase1

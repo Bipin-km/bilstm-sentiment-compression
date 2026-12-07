@@ -1,0 +1,78 @@
+{
+  "student_config": {
+    "kind": "vocab",
+    "kwargs": {
+      "vocab_size": 4000
+    }
+  },
+  "pruning_knee": 0.97,
+  "per_variant": {
+    "vanilla": {
+      "accuracy": 0.9395666666666667,
+      "precision": 0.9451157766826436,
+      "recall": 0.9333333333333333,
+      "f1": 0.9391876027236441,
+      "roc_auc": 0.9845106529333334,
+      "n": 300000,
+      "stopped_epoch": 20,
+      "train_seconds": 2185.6
+    },
+    "fitnets": {
+      "accuracy": 0.9374233333333334,
+      "precision": 0.9433734044206585,
+      "recall": 0.9307133333333333,
+      "f1": 0.937000607409048,
+      "roc_auc": 0.9835176840666667,
+      "n": 300000,
+      "stopped_epoch": 20,
+      "train_seconds": 2189.3
+    },
+    "afd": {
+      "accuracy": 0.88719,
+      "precision": 0.9181347597894873,
+      "recall": 0.8501866666666666,
+      "f1": 0.8828552539122669,
+      "roc_auc": 0.9567754699777777,
+      "n": 300000,
+      "stopped_epoch": 4,
+      "train_seconds": 3409.9
+    }
+  },
+  "winner_variant": "vanilla",
+  "winner_3seed_stats": {
+    "per_seed": {
+      "42": {
+        "accuracy": 0.9395666666666667,
+        "precision": 0.9451157766826436,
+        "recall": 0.9333333333333333,
+        "f1": 0.9391876027236441,
+        "roc_auc": 0.9845106529333334,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 2185.6
+      },
+      "13": {
+        "accuracy": 0.9380266666666667,
+        "precision": 0.9508054999039438,
+        "recall": 0.9238533333333333,
+        "f1": 0.9371356695565143,
+        "roc_auc": 0.9839954325111112,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 2181.7
+      },
+      "1337": {
+        "accuracy": 0.9372166666666667,
+        "precision": 0.9423568533020363,
+        "recall": 0.9314066666666667,
+        "f1": 0.9368497637943116,
+        "roc_auc": 0.9834394873333332,
+        "n": 300000,
+        "stopped_epoch": 20,
+        "train_seconds": 2227.6
+      }
+    },
+    "accuracy_mean": 0.93827,
+    "accuracy_std": 0.0009746908341736852
+  }
+}

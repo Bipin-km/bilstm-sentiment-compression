@@ -1,0 +1,74 @@
+src/phase5_quantization.py:184: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  return tq.quantize_dynamic(fp32_model, {nn.LSTM, nn.Linear}, dtype=torch.qint8)
+<venv> UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+src/phase5_quantization.py:196: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  tq.prepare(qmodel, inplace=True)
+src/phase5_quantization.py:202: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  tq.convert(qmodel, inplace=True)
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  c = torch.stack([hidden_fw[1], hidden_bw[1]], 0)  # type: ignore[list-item]
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  result = torch.cat([result_fw, result_bw], result_fw.dim() - 1)
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  h = torch.stack([hidden_fw[0], hidden_bw[0]], 0)  # type: ignore[list-item]
+<venv> UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+src/phase5_quantization.py:226: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  tq.prepare_qat(qmodel, inplace=True)
+<venv> UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+src/phase5_quantization.py:244: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  tq.convert(qmodel, inplace=True)
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  c = torch.stack([hidden_fw[1], hidden_bw[1]], 0)  # type: ignore[list-item]
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  result = torch.cat([result_fw, result_bw], result_fw.dim() - 1)
+<venv> UserWarning: All inputs of this cat operator must share the same quantization parameters. Otherwise large numerical inaccuracies may occur. (Triggered internally at /pytorch/aten/src/ATen/native/quantized/cpu/TensorShape.cpp:167.)
+  h = torch.stack([hidden_fw[0], hidden_bw[0]], 0)  # type: ignore[list-item]
+=== FP32 student (reference) ===
+{'accuracy': 0.93804, 'precision': 0.9508068499917668, 'recall': 0.92388, 'f1': 0.9371500446319889, 'roc_auc': 0.9839958168222221, 'n': 300000, 'size_bytes': 1727460}
+
+=== Dynamic quantization ===
+{'accuracy': 0.9370666666666667, 'precision': 0.9544257295348998, 'recall': 0.9179666666666667, 'f1': 0.9358412342406633, 'roc_auc': 0.9838785020666667, 'n': 300000, 'size_bytes': 1214040}
+
+=== Static PTQ ===
+{'accuracy': 0.9055133333333333, 'precision': 0.9209364446658916, 'recall': 0.8871933333333333, 'f1': 0.9037500339553962, 'roc_auc': 0.9673852470000001, 'n': 300000, 'size_bytes': 1276273}
+
+=== QAT ===
+[QAT] epoch 1/2 val_acc=0.9276
+[QAT] epoch 2/2 val_acc=0.9310
+{'accuracy': 0.9272366666666667, 'precision': 0.9196136847274513, 'recall': 0.93632, 'f1': 0.9278916508382196, 'roc_auc': 0.9796208943555555, 'n': 300000, 'size_bytes': 1276273}
+
+Winner: dynamic
+
+=== Latency: PyTorch winner model (single-thread CPU) ===
+{'mean_ms': 4.139646203596688, 'p50_ms': 3.9107049960875884, 'p95_ms': 4.976501910277875, 'n_runs': 300}
+ONNX export/benchmark failed (non-fatal, documenting and continuing): No module named 'onnxscript'
+
+Phase 5 DONE marker written to results/phase5

@@ -1,0 +1,27 @@
+{
+  "fp32": {
+    "accuracy": 0.9412533333333334,
+    "precision": 0.9435955176666131,
+    "recall": 0.9386133333333333,
+    "f1": 0.9410978316087805,
+    "roc_auc": 0.9850927463333334,
+    "n": 300000,
+    "size_bytes": 1745079
+  },
+  "int8": {
+    "accuracy": 0.9413666666666667,
+    "precision": 0.9435667577852817,
+    "recall": 0.9388866666666666,
+    "f1": 0.9412208944849895,
+    "roc_auc": 0.9850926998666668,
+    "n": 300000,
+    "size_bytes": 1240177,
+    "latency_ms": {
+      "mean_ms": 0.8969074667644842,
+      "p50_ms": 0.8033665017137537,
+      "p95_ms": 1.4534892499796115,
+      "n_runs": 300
+    }
+  },
+  "note": "Equal-parameter control (Phase 3 winner alone, unpruned, undistilled), quantized via the identical ONNX Runtime INT8 path used for the deployed (pruned+distilled) student in phase5_onnx.py, for direct comparison."
+}
