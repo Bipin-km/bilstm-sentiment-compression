@@ -2,7 +2,7 @@
 
 **Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment**
 
-[![Paper](https://img.shields.io/badge/Paper-blue)](https://doi.org/10.0000/placeholder)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11281-b31b1b.svg)](https://arxiv.org/abs/2612.11281)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Code, trained models and raw metrics for a controlled study of four compression families on a
@@ -17,7 +17,7 @@ Runtime gives a model **4.7× smaller (5.82 MB → 1.24 MB)** at **94.14%** accu
 prune → distill → quantize pipeline on accuracy, size and latency (93.80%, 1.24 MB, 1.08 ms).
 
 > 📄 **Paper:** [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization
-> of BiLSTM Sentiment Classifiers for CPU Deployment](https://doi.org/10.0000/placeholder) (2026)
+> of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281) (arXiv:2612.11281, 2026)
 
 ---
 
@@ -311,19 +311,21 @@ python scripts/make_figures.py
 ## Citation
 
 ```bibtex
-@article{chaudhary2026weights,
-  title   = {Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization
-             of BiLSTM Sentiment Classifiers for CPU Deployment},
-  author  = {Chaudhary, Dharmendra Singh and Marasini, Bipin Kumar and Dallakoti, Kohinoor
-             and Kathayat, Ramesh and Sapkota, Binod},
-  year    = {2026},
-  url     = {https://doi.org/10.0000/placeholder}
+@misc{chaudhary2026weights,
+  title         = {Where the Weights Are: Embedding-Aware Pruning, Distillation, and
+                   Quantization of BiLSTM Sentiment Classifiers for CPU Deployment},
+  author        = {Chaudhary, Dharmendra Singh and Marasini, Bipin Kumar and
+                   Dallakoti, Kohinoor and Kathayat, Ramesh and Sapkota, Binod},
+  year          = {2026},
+  eprint        = {2612.11281},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.11281}
 }
 ```
 
 ## Authors
 
-Dharmendra Singh Chaudhary\*, Bipin Kumar Marasini\* · Kohinoor Dallakoti, Ramesh Kathayat ·
+[Dharmendra Singh Chaudhary](https://github.com/dharmendra016)\*, Bipin Kumar Marasini\* · Kohinoor Dallakoti, Ramesh Kathayat ·
 Binod Sapkota (supervisor)
 
 \* Joint first authors, equal contribution.
